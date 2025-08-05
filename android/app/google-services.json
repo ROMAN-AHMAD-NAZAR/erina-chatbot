@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "998745496614",
+    "project_id": "erina-1c9e8",
+    "storage_bucket": "erina-1c9e8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998745496614:android:76e911324628ae7fe95ae7",
+        "android_client_info": {
+          "package_name": "com.erisp.new_project"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "998745496614-arm32j3js6r6ue1b1p34kjkhkhuo8ih1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7XOTIKm4IJf0DzeHihxtMbxMJGwvWuD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "998745496614-arm32j3js6r6ue1b1p34kjkhkhuo8ih1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "998745496614-6bl26bs2t7tci2fmoe7luk16765tdjnu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.erisp.erina"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:998745496614:android:7005d0db0145c47ce95ae7",
+        "android_client_info": {
+          "package_name": "com.example.untitled"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "998745496614-dehg4p7uji63tuh01s43g4hl3a6nfve7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.untitled",
+            "certificate_hash": "4ef8d17a4d126093f18eef7da9d1cb051dc02483"
+          }
+        },
+        {
+          "client_id": "998745496614-arm32j3js6r6ue1b1p34kjkhkhuo8ih1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC7XOTIKm4IJf0DzeHihxtMbxMJGwvWuD8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "998745496614-arm32j3js6r6ue1b1p34kjkhkhuo8ih1.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "998745496614-6bl26bs2t7tci2fmoe7luk16765tdjnu.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.erisp.erina"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
